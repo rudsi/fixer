@@ -1,0 +1,13 @@
+{
+    "name": "fixer",
+    "private": true,
+    "packageManager": "pnpm@10.21.0",
+    "scripts": {
+        "dev": "turbo run dev",
+        "build": "turbo run build",
+        "lint": "turbo run lint"
+    },
+    "devDependencies": {
+        "turbo": "^2.6.1"
+    }
+}
